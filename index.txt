@@ -1,0 +1,1 @@
+Hello Class, welcome to the JavaScript class! In this class, we will learn about the basics of JavaScript programming language, including variables, data types, functions, and more. Let's get started!
